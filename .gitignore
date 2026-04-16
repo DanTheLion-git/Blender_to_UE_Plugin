@@ -1,0 +1,30 @@
+# Blender cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Blender backup files
+*.blend1
+*.blend2
+*.blend@
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code / editor
+.vscode/
+.idea/
+
+# Export artefacts (do not commit exported assets)
+/export/
+/exports/
+
+# Pillow / pip install remnants inside the project
+*.egg-info/
+dist/
+build/
